@@ -15,7 +15,7 @@ PROJECT LINKS
    Note: Run locally using: streamlit run streamlit_app.py
    
 🔗 GITHUB REPOSITORY
-   URL: https://github.com/Musheijaa/patent-intelligence-pipeline
+   URL: https://github.com/Musheijaa/Cloud-Assignment
    Repository: Public access for code review and collaboration
    
 📁 PROJECT STRUCTURE
@@ -331,7 +331,7 @@ CONTACT & SUPPORT
 
 Author:  Abraham Musheija
 Email:   musheija.abraham@example.com
-GitHub:  https://github.com/Musheijaa
+GitHub:  https://github.com/Musheijaa/Cloud-Assignment
 Project: Global Patent Intelligence Data Pipeline
 
 

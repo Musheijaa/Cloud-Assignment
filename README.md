@@ -79,8 +79,8 @@ patent-intelligence-pipeline/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Musheijaa/patent-intelligence-pipeline.git
-cd patent-intelligence-pipeline
+git clone https://github.com/Musheijaa/Cloud-Assignment.git
+cd Cloud-Assignment
 
 # Create virtual environment
 python -m venv .venv
@@ -372,7 +372,7 @@ Patent data sourced from [PatentsView](https://www.patentsview.org/).
 **Abraham Musheija**
 
 - GitHub: [@Musheijaa](https://github.com/Musheijaa)
-- Project: [Patent Intelligence Pipeline](https://github.com/Musheijaa/patent-intelligence-pipeline)
+- Project: [Cloud Assignment - Patent Intelligence Pipeline](https://github.com/Musheijaa/Cloud-Assignment)
 
 ## 🙏 Acknowledgments
 
