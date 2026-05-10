@@ -1,0 +1,113 @@
+================================================================================
+DASHBOARD SNAPSHOTS - INSTRUCTIONS
+================================================================================
+
+TO CAPTURE DASHBOARD SCREENSHOTS:
+================================================================================
+
+1. LAUNCH DASHBOARD:
+   cd /home/musheija-abaham/Videos/cloud
+   streamlit run code_files/streamlit_app.py
+
+2. WAIT FOR DASHBOARD TO LOAD:
+   - Browser will open automatically at http://localhost:8501
+   - Wait for all data to load completely
+
+3. TAKE SCREENSHOTS:
+   
+   SNAPSHOT 1: dashboard_executive.png
+   - Navigate to: "Executive Dashboard" page
+   - Ensure all KPIs, charts, and tables are visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 2: dashboard_q1.png
+   - Navigate to: "Q1: Top Inventors" page
+   - Ensure bar chart and data table are visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 3: dashboard_q2.png
+   - Navigate to: "Q2: Top Companies" page
+   - Ensure bar chart and data table are visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 4: dashboard_q3.png
+   - Navigate to: "Q3: Country Analysis" page
+   - Ensure both bar chart and pie chart are visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 5: dashboard_q4.png
+   - Navigate to: "Q4: Trends Over Time" page
+   - Ensure area chart and data table are visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 6: dashboard_q5.png
+   - Navigate to: "Q5: Patent Details" page
+   - Ensure data table is visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 7: dashboard_q6.png
+   - Navigate to: "Q6: CTE Analysis" page
+   - Ensure data table is visible
+   - Take full-page screenshot
+   
+   SNAPSHOT 8: dashboard_q7.png
+   - Navigate to: "Q7: Rankings" page
+   - Ensure data table is visible
+   - Take full-page screenshot
+
+4. SAVE SCREENSHOTS:
+   - Save all screenshots to: FINAL_SUBMISSION/snapshots/
+   - Use exact filenames as listed above
+   - Format: PNG (recommended) or JPG
+   - Resolution: 1920x1080 or higher
+
+5. VERIFY:
+   - Check all 8 screenshots are saved
+   - Verify images are clear and readable
+   - Ensure all charts and tables are visible
+
+
+SCREENSHOT TOOLS:
+================================================================================
+
+LINUX:
+- Gnome Screenshot: gnome-screenshot
+- Flameshot: flameshot gui
+- Spectacle (KDE): spectacle
+
+MACOS:
+- Command+Shift+3: Full screen
+- Command+Shift+4: Selection
+- Command+Shift+5: Screenshot options
+
+WINDOWS:
+- Snipping Tool: Built-in
+- Windows+Shift+S: Screenshot
+- Print Screen: Full screen
+
+BROWSER EXTENSIONS:
+- Awesome Screenshot
+- Nimbus Screenshot
+- Full Page Screen Capture
+
+
+AFTER TAKING SCREENSHOTS:
+================================================================================
+
+1. Place all 8 PNG files in: FINAL_SUBMISSION/snapshots/
+2. Verify filenames match exactly:
+   - dashboard_executive.png
+   - dashboard_q1.png
+   - dashboard_q2.png
+   - dashboard_q3.png
+   - dashboard_q4.png
+   - dashboard_q5.png
+   - dashboard_q6.png
+   - dashboard_q7.png
+
+3. Check file sizes (should be 500KB - 2MB each)
+4. Open each image to verify quality
+5. Proceed with creating final ZIP file
+
+
+================================================================================
